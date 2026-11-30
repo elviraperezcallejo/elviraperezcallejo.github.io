@@ -11,6 +11,11 @@
   window.PUBLICATIONS = {
     research: {
       papers: [
+        { authors: ["C. Galindo", "F. Monserrat", "C.-J. Moreno-Ávila", ME], year: 2026,
+          title: "Nef divisors of surfaces given by pencils at infinity",
+          venue: "Mediterranean Journal of Mathematics", details: "23:249",
+          url: "https://doi.org/10.1007/s00009-026-03244-7",
+          arxiv: "https://arxiv.org/abs/2602.15703" },
         { authors: ["C. Galindo", "F. Monserrat", ME], year: 2025,
           title: "Algebraic integrability with bounded genus",
           venue: "Journal of Differential Equations", details: "440:113466",
@@ -28,9 +33,6 @@
           arxiv: "https://arxiv.org/abs/2202.06134" }
       ],
       preprints: [
-        { authors: ["C. Galindo", "F. Monserrat", "C.-J. Moreno-Ávila", ME], year: 2026,
-          title: "Nef divisors of surfaces given by pencils at infinity",
-          venue: "arXiv:2602.15703", arxiv: "https://arxiv.org/abs/2602.15703" },
         { authors: ["C. Galindo", "F. Monserrat", ME], year: 2025,
           title: "Linear weighted bounded negativity",
           venue: "arXiv:2501.14519", arxiv: "https://arxiv.org/abs/2501.14519" }
