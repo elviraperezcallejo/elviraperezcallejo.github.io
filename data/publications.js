@@ -28,7 +28,7 @@
           arxiv: "https://arxiv.org/abs/2105.01483" },
         { authors: ["C. Galindo", "F. Monserrat", ME], year: 2022,
           title: "Algebraic integrability of planar polynomial vector fields by extension to Hirzebruch surfaces",
-          venue: "Qualitative Theory of Dynamical Systems", details: "1–22",
+          venue: "Qualitative Theory of Dynamical Systems", details: "21:126",
           url: "https://link.springer.com/article/10.1007/s12346-022-00655-1",
           arxiv: "https://arxiv.org/abs/2202.06134" }
       ],
